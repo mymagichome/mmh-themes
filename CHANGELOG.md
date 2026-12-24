@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+- **Seletores legíveis.** As listas de opções abriam com fundo transparente e o texto se misturava com
+  a tela de trás. `card-background-color` passa a ser grafite sólido (`#2B2622`) nos dois temas.
+- Item selecionado nas listas em azul MMH (`#34454A`).
+- O vidro dos cards não muda. Menu lateral, tabelas de dados e emblemas continuam transparentes.
+
 ## 0.2.0
 - **Sem card-mod.** O vidro dos cards usa as variáveis nativas do HA (`ha-card-background:
   var(--mmh-vidro)` e `ha-card-backdrop-filter`); títulos e markdown só de texto ficam sem vidro pelo

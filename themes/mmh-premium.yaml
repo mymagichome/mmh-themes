@@ -92,7 +92,15 @@ mmh-premium:
   # Títulos (heading) e markdown só de texto ficam sem vidro pelo próprio HA.
   ha-card-background: "var(--mmh-vidro)"
   ha-card-backdrop-filter: "blur(20px) saturate(1.1)"
-  card-background-color: "transparent"
+  # Fundo de seletores, menus e listas que abrem sobre a tela: precisa ser
+  # sólido. O vidro dos cards não usa esta cor (vem de ha-card-background).
+  card-background-color: "#2B2622"
+  # Herdavam a cor acima; continuam transparentes, como antes.
+  sidebar-background-color: "transparent"
+  data-table-background-color: "transparent"
+  label-badge-background-color: "transparent"
+  # Item selecionado nas listas: azul MMH (o padrão do HA fica quase preto).
+  ha-color-fill-primary-quiet-resting: "#34454A"
   ha-card-border-radius: "22px"
   ha-card-border-color: "rgba(244, 244, 244, 0.08)"
   ha-card-border-width: "0.5px"
@@ -200,7 +208,11 @@ mmh-premium-lite:
   app-header-text-color: "#F4F4F4"
   ha-card-background: "var(--mmh-vidro)"
   ha-card-backdrop-filter: "none"
-  card-background-color: "transparent"
+  card-background-color: "#2B2622"
+  sidebar-background-color: "transparent"
+  data-table-background-color: "transparent"
+  label-badge-background-color: "transparent"
+  ha-color-fill-primary-quiet-resting: "#34454A"
   ha-card-border-radius: "22px"
   ha-card-border-color: "rgba(244, 244, 244, 0.08)"
   ha-card-border-width: "0.5px"

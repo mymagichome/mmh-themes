@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.1
+## 0.2.1-beta.1
 - **Seletores legíveis.** As listas de opções abriam com fundo transparente e o texto se misturava com
   a tela de trás. `card-background-color` passa a ser grafite sólido (`#2B2622`) nos dois temas.
 - Item selecionado nas listas em azul MMH (`#34454A`).
